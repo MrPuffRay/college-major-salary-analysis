@@ -1,0 +1,9 @@
+# Third-party input data
+data/
+*.csv
+
+# Local environments and notebook state
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
